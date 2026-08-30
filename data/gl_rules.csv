@@ -1,0 +1,13 @@
+vendor_match,gl_code,gl_description,cost_center
+# Rules are matched in order — put narrow/specific rules before broad ones.
+# Matching is case-insensitive substring in either direction.
+# A rule for "Northwind" matches "Northwind Office Supply", and vice versa.
+# Add a row for each new vendor as invoices come in; no Python needed.
+Northwind Office Supply,6100,Office Supplies,ADMIN
+Ferro Steel,5400,Raw Materials - Steel,PROD
+Acme,6200,Professional Services,ADMIN
+AT&T,7100,Telephone & Internet,ADMIN
+FedEx,6500,Shipping & Freight,ADMIN
+UPS,6500,Shipping & Freight,ADMIN
+Amazon Business,6100,Office Supplies,ADMIN
+Home Depot,5600,Maintenance & Repairs,FAC

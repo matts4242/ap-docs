@@ -1,0 +1,8 @@
+min_amount,max_amount,approver_name,approver_email
+# AP-Docs approval routing rules
+# Rules are matched in order — first match wins.
+# Put narrow dollar ranges before broad ones.
+# Change approver_email values to real addresses before going live.
+0,4999.99,AP Supervisor,ap.supervisor@yourcompany.com
+5000,24999.99,Finance Director,finance.director@yourcompany.com
+25000,9999999.99,CFO,cfo@yourcompany.com
